@@ -26,6 +26,8 @@ Un IDE para trabajar puede ser Spyder. Para instalarlo, dentro del entorno `boar
 
 Spyder instalará también paquetes como `ipython`, `regex`, `six` entre muchos otros.
 
+Para abrir Spyder, usar el comando `spyder` dentro del entorno `boardgame` de anaconda.
+
 
 
 
