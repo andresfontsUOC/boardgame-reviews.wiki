@@ -15,10 +15,9 @@ Puede consultarse la documentación oficial en este enlace: https://docs.conda.i
 
    `conda create -n boardgame python=3.7`
 
-3. Nos pregunta si queremos proceder, indica`mos que sí tecleando `y`
+3. Nos pregunta si queremos proceder, indicamos que sí tecleando `y`
 
 ¡Listo! Podemos consultar los entornos de conda con el comando `conda env list`. Deberíamos obtener el `base` y el `boardgame`
-![image](https://user-images.githubusercontent.com/84613647/159577240-4f425cb6-5ea9-441a-a38f-00e1fe749b09.png)
 
 Para activar el entorno `boardgame` lo hacemos con el comando `conda activate boardgame`. Consultamos las librerías instaladas en un entorno con `conda list`.
 
