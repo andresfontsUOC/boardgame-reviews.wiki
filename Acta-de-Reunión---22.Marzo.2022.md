@@ -17,7 +17,7 @@ Miembros del equipo
 
 ##  Borrador tareas a realizar
 
-1. Instalación entorno python --> Andres prepara entorno y comparte instrucciones. Entregar cuanto antes y documentar en el README.md
+1. Instalación entorno python --> **Hecho!**
 
 2. Completar preguntas pdf PRA1 (parte descriptiva) --> Ignacio trabaja un primer borrador en página Wiki de GitHub
    * Entre otras cosas, definir qué campos contendrá el dataset (año de publicación, nota global, precio, editorial, etc)
