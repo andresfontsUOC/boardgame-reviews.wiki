@@ -6,5 +6,10 @@ Acordamos trabajar en un dataset que contenga reseñas de juegos de mesa publica
 
 Realizaremos el web scraping con Python
 
+Utilizar Miniconda3 como distribución de python sobre Python 3.7 https://docs.conda.io/en/latest/miniconda.html
+
+# Instrucciones para crear entorno de python para crear el dataset
+ - ANDRES
+
 
 
