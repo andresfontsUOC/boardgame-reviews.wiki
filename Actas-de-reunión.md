@@ -11,21 +11,31 @@ Utilizar Miniconda3 como distribución de python sobre Python 3.7 https://docs.c
 # Instrucciones para crear entorno de python para crear el dataset
  - ANDRES
 
-# Borrador tareas a realizar
+##  Borrador tareas a realizar
 
-1. Instalación entorno python --> Andres prepara entorno y comparte instrucciones
+1. Instalación entorno python --> Andres prepara entorno y comparte instrucciones. Entregar cuanto antes y documentar en el README.md
+
 2. Completar preguntas pdf PRA1 (parte descriptiva) --> Ignacio trabaja un primer borrador en página Wiki de GitHub
-* Entre otras cosas, definir qué campos contendrá el dataset (año de publicación, nota global, precio, editorial, etc)
-3. Búsqueda de librerías para _web scraping_ --> Ambos
+   * Entre otras cosas, definir qué campos contendrá el dataset (año de publicación, nota global, precio, editorial, etc)
+   * Para sábado 26 de marzo a las 11h tener un borrador de las preguntas 1-7
+
+3. Búsqueda de librerías para _web scraping_ --> Para sábado 26 11h proponer librerías (Andrés)
+
 4. Estrategia a seguir para evitar el bloqueo
-* Aclarar con profesor UOC estrategia para conseguir los datos --> Ignacio Such
-* Si es necesario, solicitar permiso a mishigeek --> Ignacio Such
-5. Dividir el problema a resolver en partes
-* Dada una dirección web de una reseña, obtener los campos previamente definidos
-* Obtener todos los enlaces a cada una de las reseñas de mishigeek.com
-   * Por ejemplo, usando regex, función recursiva, etc
-* Juntar ambas piezas para obtener el dataset
+
+5. Dividir el problema a resolver en partes --> Andrés dar más detalle de los pasos a seguir/tareas a realizar
+   * Dada una dirección web de una reseña, obtener los campos previamente definidos
+   * Obtener todos los enlaces a cada una de las reseñas de mishigeek.com
+      * Por ejemplo, usando regex, función recursiva, etc
+   * Juntar ambas piezas para obtener el dataset
+
 6. Preparación del vídeo, documentar y entregar
+
+## Otras tareas pendientes
+* Consulta de dudas --> Ignacio Such
+   * Qué se nos pide en "Representación Gráfica".
+   * Consultar al profesor si es necesario recibir autorización de mishigeek.com para realizar el trabajo.
+   * Si es necesario, enviar correo a mishigeek informando del objetivo del trabajo y aclarar si podemos o no compartir los datos de forma pública.
 
 
 
