@@ -28,6 +28,16 @@ Spyder instalará también paquetes como `ipython`, `regex`, `six` entre muchos 
 
 Para abrir Spyder, usar el comando `spyder` dentro del entorno `boardgame` de anaconda.
 
+## Librerías de Python para Web Scraping
+En esta sección añadimos las librerías que utilizaremos para realizar la práctica, junto con las instrucciones de instalación
+
+### Beautifulsoup4
+Descripicón pendiente
+
+`conda install -y -c anaconda beautifulsou4`
+
+Link anaconda: https://anaconda.org/anaconda/beautifulsoup4
+
 
 
 
