@@ -3,4 +3,5 @@ En esta página de la wiki podemos anotar la documentación consultada para la e
 * Entrada de Kaggle donde indica las licencias típicas para datasets (https://www.kaggle.com/general/116302). Consultado 22 Mar 2022
 * Documentación de la librería BeautifulSoup https://www.crummy.com/software/BeautifulSoup/bs4/doc/. Consultado el 23 de Mar 2022
 * Consulta cómo comprobar respuesta de Python Requests https://stackoverflow.com/questions/54087303/python-requests-how-to-check-for-200-ok. Consultado 23 Mar 2022
+* Documentación Python Requests https://docs.python-requests.org/en/latest/. Consultado 23 Mar 2022
 
