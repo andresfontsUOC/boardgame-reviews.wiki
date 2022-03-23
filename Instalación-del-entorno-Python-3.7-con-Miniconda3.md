@@ -34,7 +34,7 @@ En esta sección añadimos las librerías que utilizaremos para realizar la prá
 ### Beautifulsoup4
 Descripicón pendiente
 
-`conda install -y -c anaconda beautifulsou4`
+`conda install -y -c anaconda beautifulsoup4`
 
 Link anaconda: https://anaconda.org/anaconda/beautifulsoup4
 
