@@ -10,10 +10,9 @@ Miembros del Equipo
    * Buscar un juego de mesa por puntuación y según diferentes criterios
    * etc
 
-* Realizaremos el web scraping con Python
-* Utilizar Miniconda3 como distribución de python sobre Python 3.7 https://docs.conda.io/en/latest/miniconda.html
-* Utilizar GitHub Desktop para interactuar con el repositorio git hub (clonar repo, hace commit, etc)
-
+* Realizaremos el web scraping con Python 3.7
+   * Utilizar Miniconda3 como distribución de python sobre Python 3.7 https://docs.conda.io/en/latest/miniconda.html
+   * Utilizar GitHub Desktop para interactuar con el repositorio git hub (clonar repo, hace commit, etc)
 
 ##  Borrador tareas a realizar
 
