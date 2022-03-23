@@ -1,4 +1,4 @@
-Miembros del equipo
+Miembros del Equipo
 * Ignacio Such Ballester
 * Andrés Fonts Santana
 
@@ -12,7 +12,7 @@ Miembros del equipo
 
 * Realizaremos el web scraping con Python
 * Utilizar Miniconda3 como distribución de python sobre Python 3.7 https://docs.conda.io/en/latest/miniconda.html
-* Utilizar GitHub Desktop para interactar con el repositorio git hub (clonar repo, hace commit, etc)
+* Utilizar GitHub Desktop para interactuar con el repositorio git hub (clonar repo, hace commit, etc)
 
 
 ##  Borrador tareas a realizar
@@ -35,11 +35,18 @@ Miembros del equipo
 
 6. Preparación del vídeo, documentar y entregar
 
-## Otras tareas pendientes
+## Otras tareas pendientes --> **Hecho!**
 * Consulta de dudas --> Ignacio Such
    * Qué se nos pide en "Representación Gráfica".
    * Consultar al profesor si es necesario recibir autorización de mishigeek.com para realizar el trabajo.
    * Si es necesario, enviar correo a mishigeek informando del objetivo del trabajo y aclarar si podemos o no compartir los datos de forma pública.
+
+
+
+ANEXOS:
+ Autorización de tratado de datos Mishigeek.com:
+[Autorización Recopilación de Datos Mishigeek.pdf]
+(https://github.com/andresfontsUOC/boardgame-reviews/files/8334423/Autorizacion.Recopilacion.de.Datos.Mishigeek.pdf)
 
 
 
