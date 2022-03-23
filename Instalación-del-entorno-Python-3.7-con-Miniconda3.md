@@ -32,11 +32,16 @@ Para abrir Spyder, usar el comando `spyder` dentro del entorno `boardgame` de an
 En esta sección añadimos las librerías que utilizaremos para realizar la práctica, junto con las instrucciones de instalación
 
 ### Beautifulsoup4
+Link de la lib: https://www.crummy.com/software/BeautifulSoup/bs4/doc/
+Link anaconda: https://anaconda.org/anaconda/beautifulsoup4
+
 Descripicón pendiente
 
-`conda install -y -c anaconda beautifulsoup4`
+1. Activamos entorno `boardgame` con el comando `conda activate boardgame` dentro de una sesión de anaconda3
 
-Link anaconda: https://anaconda.org/anaconda/beautifulsoup4
+2. Usamos el comando `conda install -y -c anaconda beautifulsoup4` para instalar la librería en nuestro entorno `boardgame`
+
+
 
 
 
