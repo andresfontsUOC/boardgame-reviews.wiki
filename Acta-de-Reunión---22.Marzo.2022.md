@@ -43,8 +43,10 @@ Miembros del Equipo
 
 
 
-ANEXOS:
- Autorización de tratado de datos Mishigeek.com:
+## ANEXOS:
+ 
+* Autorización de tratado de datos Mishigeek.com:
+
 [Autorización Recopilación de Datos Mishigeek.pdf]
 (https://github.com/andresfontsUOC/boardgame-reviews/files/8334423/Autorizacion.Recopilacion.de.Datos.Mishigeek.pdf)
 
