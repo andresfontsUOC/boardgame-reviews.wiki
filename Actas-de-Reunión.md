@@ -43,7 +43,31 @@ Miembros del Equipo
 
 
 # Acta de reunión 26.Marzo.2022
-Descripción
+Tanto Andrés como Ignacio tenemos entorno listo para trabajar.
+
+Primeras pruebas realizadas, es necesario cambiar el header del request HTTP (User Agent) para evitar el bloqueo. Hemos comprobado que analizando el sitemap.xml no obtenemos todas las reseñas.
+
+Para evitar bloqueo hemos conseguido consentimiento del propietario de la web. No consiente compartir los datos de forma pública, pero sí realizar web scraping en su web.
+
+Abrir y cerrar cada conexión con requests.get() es un proceso lento, pero garantiza que no saturamos el servidor por exceso de peticiones.
+
+Dividir el problema a resolver en partes
+* No es suficiente con el sitemap.xml
+* Las reseñas se encuentran organizadas en ../page/<X>, podemos realizar peticiones aumentando el valor de <X> hasta recibir un error 404
+* Encontramos diferentes tipos de reseñas, algunas que tienen valoraciones, otras no las tienen. Faltará decidir si analizamos todas las reseñas o dejamos de lado las que no cumplan un determinado formato. Dependerá de la complejidad y del impacto en la cantidad de datos del dataset.
+* Los bloques son:
+    1. Obtener todos los enlaces con reseñas y guardarlos en un fichero en formato .csv (script de python). **Responsable: Andrés Fonts**
+    2. Crear una función en python que dado un url de una reseña (variable tipo `string`) obtiene los campos definidos y devuelve un array. **Responsable: Ignacio Such**
+    3. Un script que abre el csv con reseñas e itera sobre la función de python (punto 2) y guarda el dataset en formato csv (NOTA: contemplar posibilidad de encriptar el dataset, usando `cipher`/`decipher`). **Responsable: Por determinar**
+
+
+
+
+
+
+
+
+
 
 
 # Anexos
