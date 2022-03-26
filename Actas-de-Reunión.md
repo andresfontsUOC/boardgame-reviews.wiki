@@ -65,6 +65,8 @@ Medir tiempo entre request y request para documentar los delays, justificar evit
 
 ## Tareas Pendientes
 * Búsqueda sobre datasets o estudios/análisis de reseñas de juegos de mesa. En caso de no haber, buscar algún ejemplo similar. Responsable: **Andrés**
+* Subir respuestas a preguntas 1-11 en formato Markdown dentro de /doc **Ignacio**
+* 
 
 
 
