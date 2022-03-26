@@ -2,6 +2,7 @@ Miembros del Equipo
 * Ignacio Such Ballester
 * Andrés Fonts Santana
 
+# Acta Reunión 22.Marzo.2022
 * Acordamos trabajar en un dataset que contenga reseñas de juegos de mesa publicados en mishigeek.com (https://mishigeek.com/). Capturaremos las reseñas, cogiendo datos como la fecha de publicación, la editoria, nota global, etc. Consideremos que sería interesante en supuestos como:
    * Identificar los mejores juegos publicados cada año según mishigeek.com
    * Saber qué editoriales de juegos de mesa tienen más éxito
@@ -41,8 +42,11 @@ Miembros del Equipo
    * Si es necesario, enviar correo a mishigeek informando del objetivo del trabajo y aclarar si podemos o no compartir los datos de forma pública.
 
 
+# Acta de reunión 26.Marzo.2022
+Descripción
 
-## ANEXOS:
+
+# Anexos
  
 * Autorización de tratado de datos Mishigeek.com:
 
