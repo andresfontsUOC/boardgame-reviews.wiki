@@ -63,10 +63,11 @@ Dividir el problema a resolver en partes
 * Otros cometnarios
 Medir tiempo entre request y request para documentar los delays, justificar evitar el bloqueo y considerar si añadimos más delays o no...
 
-## Tareas Pendientes
+## Tareas Pendientes para el 30.Marzo.2022
 * Búsqueda sobre datasets o estudios/análisis de reseñas de juegos de mesa. En caso de no haber, buscar algún ejemplo similar. Responsable: **Andrés**
 * Subir respuestas a preguntas 1-11 en formato Markdown dentro de /doc **Ignacio**
-* 
+* Primer borrador de script para obtener los campos de una reseña de mishigeek.com
+* Primer borrador de script para obtener todas las reseñas que no estan en el sitemap.xml.
 
 
 
