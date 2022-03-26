@@ -60,8 +60,11 @@ Dividir el problema a resolver en partes
     2. Crear una función en python que dado un url de una reseña (variable tipo `string`) obtiene los campos definidos y devuelve un array. También será necesario obtener metadatos como fecha de publicación de la reseña en mishigeek.com **Responsable: Ignacio Such**.
     3. Un script que abre el csv con reseñas e itera sobre la función de python (punto 2) y guarda el dataset en formato csv (NOTA: contemplar posibilidad de encriptar el dataset, usando `cipher`/`decipher`). **Responsable: Por determinar**
 
+* Otros cometnarios
+Medir tiempo entre request y request para documentar los delays, justificar evitar el bloqueo y considerar si añadimos más delays o no...
 
-
+## Tareas Pendientes
+* Búsqueda sobre datasets o estudios/análisis de reseñas de juegos de mesa. En caso de no haber, buscar algún ejemplo similar. Responsable: **Andrés**
 
 
 
