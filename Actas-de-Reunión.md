@@ -57,7 +57,7 @@ Dividir el problema a resolver en partes
 * Encontramos diferentes tipos de reseñas, algunas que tienen valoraciones, otras no las tienen. Faltará decidir si analizamos todas las reseñas o dejamos de lado las que no cumplan un determinado formato. Dependerá de la complejidad y del impacto en la cantidad de datos del dataset.
 * Los bloques son:
     1. Obtener todos los enlaces con reseñas y guardarlos en un fichero en formato .csv (script de python). **Responsable: Andrés Fonts**
-    2. Crear una función en python que dado un url de una reseña (variable tipo `string`) obtiene los campos definidos y devuelve un array. **Responsable: Ignacio Such**
+    2. Crear una función en python que dado un url de una reseña (variable tipo `string`) obtiene los campos definidos y devuelve un array. También será necesario obtener metadatos como fecha de publicación de la reseña en mishigeek.com **Responsable: Ignacio Such**.
     3. Un script que abre el csv con reseñas e itera sobre la función de python (punto 2) y guarda el dataset en formato csv (NOTA: contemplar posibilidad de encriptar el dataset, usando `cipher`/`decipher`). **Responsable: Por determinar**
 
 
