@@ -5,4 +5,5 @@ En esta página de la wiki podemos anotar la documentación consultada para la e
 * Consulta cómo comprobar respuesta de Python Requests https://stackoverflow.com/questions/54087303/python-requests-how-to-check-for-200-ok. Consultado 23 Mar 2022
 * Documentación Python Requests https://docs.python-requests.org/en/latest/. Consultado 23 Mar 2022
 * Documentación Tipos de Licencias https://creativecommons.org/licenses/ Consultado 30 Mar 2022
+* Consulta cómo buscar por clase. https://stackoverflow.com/questions/5041008/how-to-find-elements-by-class. Consultado 31 de Mar 2022
 
