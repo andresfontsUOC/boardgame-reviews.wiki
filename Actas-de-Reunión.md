@@ -69,6 +69,15 @@ Medir tiempo entre request y request para documentar los delays, justificar evit
 * Primer borrador de script para obtener los campos de una reseña de mishigeek.com
 * Primer borrador de script para obtener todas las reseñas que no estan en el sitemap.xml.
 
+# Acta de reunión 31.Marzo.2020
+Siguientes pasos:
+* Publicar borrador práctica. Responsable **Andrés**
+* Búsqueda análisis anteriores. Responsable **Andrés**
+* Relativo al código
+   * Empaquetar solución en formato función para el análisis de reseñas. El formato de entrada es el enlace y un string que contiene la valoración cualitativa. Llamar a la función `get_info` **Ignacio**
+   * Añadir capturar otros datos del juego como duración, precio, etc **Ignacio**
+   * Script que itera sobre enlaces llamando a get_info **Andrés**
+
 
 
 
