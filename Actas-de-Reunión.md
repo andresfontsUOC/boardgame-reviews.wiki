@@ -69,7 +69,7 @@ Medir tiempo entre request y request para documentar los delays, justificar evit
 * Primer borrador de script para obtener los campos de una reseña de mishigeek.com
 * Primer borrador de script para obtener todas las reseñas que no estan en el sitemap.xml.
 
-# Acta de reunión 31.Marzo.2020
+# Acta de reunión 31.Marzo.2022
 Siguientes pasos:
 * Publicar borrador práctica. Responsable **Andrés**
 * Búsqueda análisis anteriores. Responsable **Andrés**
