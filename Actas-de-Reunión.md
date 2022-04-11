@@ -58,7 +58,7 @@ Dividir el problema a resolver en partes
 * Los bloques son:
     1. Obtener todos los enlaces con reseñas y guardarlos en un fichero en formato .csv (script de python). **Responsable: Andrés Fonts** --> **Hecho!**
     2. Crear una función en python que dado un url de una reseña (variable tipo `string`) obtiene los campos definidos y devuelve un array. También será necesario obtener metadatos como fecha de publicación de la reseña en mishigeek.com **Responsable: Ignacio Such**. --> **Hecho!**
-    3. Un script que abre el csv con reseñas e itera sobre la función de python (punto 2) y guarda el dataset en formato csv (NOTA: contemplar posibilidad de encriptar el dataset, usando `cipher`/`decipher`). **Responsable: Por determinar** --> **Hecho!**
+    3. Un script que abre el csv con reseñas e itera sobre la función de python (punto 2) y guarda el dataset en formato csv (NOTA: contemplar posibilidad de encriptar el dataset, usando `cipher`/`decipher`). **Responsable: Por determinar** 
 
 * Otros cometnarios
 Medir tiempo entre request y request para documentar los delays, justificar evitar el bloqueo y considerar si añadimos más delays o no...
@@ -74,7 +74,7 @@ Siguientes pasos:
 * Publicar borrador práctica. Responsable **Andrés** --> **Hecho!**
 * Búsqueda análisis anteriores. Responsable **Andrés** --> **Hecho!**
 * Relativo al código --> 
-   * Empaquetar solución en formato función para el análisis de reseñas. El formato de entrada es el enlace y un string que contiene la valoración cualitativa. Llamar a la función `get_info` **Ignacio** --> HECHO!
+   * Empaquetar solución en formato función para el análisis de reseñas. El formato de entrada es el enlace y un string que contiene la valoración cualitativa. Llamar a la función `get_info` **Ignacio** --> **Hecho!**
    * Añadir capturar otros datos del juego como duración, precio, etc **Ignacio** --> **Hecho!**
    * Script que itera sobre enlaces llamando a get_info **Andrés** --> **Hecho!**
 
